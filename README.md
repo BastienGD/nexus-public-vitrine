@@ -8,7 +8,7 @@ Site publié : https://bastiengd.github.io/nexus-public-vitrine/
 
 Le dépôt ne contient que les fichiers de cette vitrine et ces instructions. Il ne contient ni code applicatif NEXUS, ni données utilisateur, ni authentification, ni paiement, ni tarifs. La page indique clairement que le produit est en développement privé et qu’aucun accès public n’est proposé.
 
-Le contenu reprend la direction éditoriale de la présentation commerciale existante dans `NEXUS-LANDING-01` (commit `2f820876dd7b9aff711450be827039b8d81277d0`), avec un texte et une mise en forme statiques propres à cette page. Aucun code applicatif, screenshot, style applicatif ou comportement dynamique de NEXUS n’est inclus.
+Le contenu reprend la présentation commerciale existante de NEXUS (commit `2f820876dd7b9aff711450be827039b8d81277d0`, branche `codex/nexus-landing-01`), avec un texte et une mise en forme statiques propres à cette page. La page inclut trois captures d’interface (kanban, chronologie) montrant un projet fictif, ainsi qu’une animation CSS d’entrée. Aucun code applicatif, style applicatif ou comportement dynamique de NEXUS n’est inclus, et les tarifs ne figurent pas sur la page.
 
 ## Publication
 
